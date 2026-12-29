@@ -30,6 +30,7 @@ For teams that have found product-market fit and need to scale pipeline.
 | AI Outbound | [MachGTM](https://machgtm.com) | [Current terms](https://machgtm.com/pricing) | Research + outreach + replies, all channels |
 | Email infrastructure | Smartlead / Instantly | $97-$300 | If you need volume >50/day |
 | Data enrichment | Clay | $149-$800 | Custom enrichment workflows |
+| B2B contact data for AI agents | [Leadsets](https://www.leadsets.ai) | From $29 | Unlimited B2B Contact Data for AI Agents, Starting from $29/mo (paid plans; fair-use rate limits apply) |
 | LinkedIn | Sales Navigator | $99/user | Advanced search + signal alerts |
 | Conversation intel | Gong or Chorus | $100-$200/user | After you're running >10 demos/month |
 
